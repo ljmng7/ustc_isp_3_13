@@ -1,2 +1,2 @@
 #include<stdio.h>
-int factorial();
+int factorial(int n);
